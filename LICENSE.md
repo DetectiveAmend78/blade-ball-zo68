@@ -1,4 +1,4 @@
-# 
+# no-ban Scripts for blade ball is the best blade ball Script, featuring invisibility and instant win. Safe and powerful for all your needs.
 
 
 
